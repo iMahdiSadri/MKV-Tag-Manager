@@ -1,0 +1,43 @@
+# Compiled executables
+*.exe
+*.dll
+
+# Advanced Installer
+Advanced Installer/MKV Tag Manager-cache/
+Advanced Installer/*.back*.aip
+Advanced Installer/MKV Tag Manager.exe
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# PowerShell
+*.ps1~logs
+
+# User-specific files
+downloadedCover.*
+cover.*
+tempTags.xml
+*.log
+
+# Visual Studio Code
+.vscode/
+
+# JetBrains Rider
+.idea/
+
+# Build results
+bin/
+obj/
+[Rr]elease/
+[Rr]eleasePublic/
+
+# Backup files
+*~
+*.bak
+*.tmp
+
+# Extracted tags
+*.xml
